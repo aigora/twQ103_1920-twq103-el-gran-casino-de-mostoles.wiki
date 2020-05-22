@@ -13,3 +13,4 @@ La primera genera un numero aleatorio del 1 al 13 para jugar al BlackJack, recib
 La segunda funcion muestra simplemente la tabla de premios de las tragaperras.
 ![](https://github.com/aigora/twQ103_1920-twq103-el-gran-casino-demostoles/blob/images/Captura%20de%20pantalla%20(2).png)
 Las utimas dos funciones imprimen por pantalla el menu de informacion que te explica ambos juegos.
+![](https://github.com/aigora/twQ103_1920-twq103-el-gran-casino-de-mostoles/blob/images/Captura%20de%20pantalla%20(5).png)
