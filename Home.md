@@ -9,4 +9,4 @@ El trabajo es un simulador de un casino que contiene los juegos de BlackJack y u
 El programa cuenta con varias funciones.
 La primera genera un numero aleatorio del 1 al 13 para jugar al BlackJack, recibiendo ya los dos primeros elementos. Como todas las figuras valen 10, su valor se iguala a 10. La siguiente parte del código es para poder usar el as como 1 y como 11, dependiendo de tus demás cartas. La función te devuelve el total de las cartas.
 
-![](https://github.com/aigora/punto_inicio/blob/master/images/Capturadepantalla(1).png)
+![]https://github.com/aigora/twQ103_1920-twq103-el-gran-casino-de-mostoles/blob/images/Captura%20de%20pantalla%20(1).png
